@@ -42,7 +42,7 @@ var allCrabData = [
         attributes : [
             { key: "geographicLocation" , values : ["mainland"] },
             { key: "antennulesColour" , values : ["red", "orange"] },
-            { key: "outerClawSurface" , values : ["smallBumps"] },
+            { key: "outerClawSurface" , values : ["smallBumps", "furry"] },
             { key: "antenaeColour" , values : ["redWhiteBands"] },
         ],
         details : [
