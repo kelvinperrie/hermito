@@ -48,9 +48,9 @@ header {
     background-color: #e5d6cf;
     /* padding: 3px; */
     overflow: hidden;
-    -moz-box-shadow:    5px 5px 4px 0px #888;
-    -webkit-box-shadow: 5px 5px 4px 0px #888;
-    box-shadow:         5px 5px 4px 0px #888;
+    -moz-box-shadow: 5px 5px 6px 0px rgba(80, 55, 40, 0.3);
+    -webkit-box-shadow: 5px 5px 6px 0px rgba(80, 55, 40, 0.3);
+    box-shadow: 5px 5px 6px 0px rgba(80, 55, 40, 0.3);
 }
 .crab-title {
     font-size: 1.2em;
@@ -98,7 +98,7 @@ header {
     position: relative;
     cursor: pointer;
     overflow: hidden;
-    background-color: #626262;
+    background-color: #4a423e;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -179,10 +179,10 @@ header {
 /* general popup styles - either the compare dialog or the large image popup */
 .popup {
     background-color: #EEE2DC;
-    -moz-box-shadow:    5px 5px 4px 0px #888;
-    -webkit-box-shadow: 5px 5px 4px 0px #888;
-    box-shadow:         5px 5px 4px 0px #888;
-    color: #0251a0;
+    -moz-box-shadow: 5px 5px 6px 0px rgba(80, 55, 40, 0.3);
+    -webkit-box-shadow: 5px 5px 6px 0px rgba(80, 55, 40, 0.3);
+    box-shadow: 5px 5px 6px 0px rgba(80, 55, 40, 0.3);
+    color: #343434;
     border: 1px solid #888;
     border-radius: 5px;
     width: 100%;
@@ -373,15 +373,16 @@ footer {
 .possible-value-container{
     margin: 5px;
     padding: 5px;
-    background-color: #C5C6C7;
+    background-color: #d9ccc5;
     cursor: pointer;
-    color: #fff;
+    color: #343434;
     text-align: center;
     font-size: .8em;
     min-width: 66px;
 }
 
 .selected-filter-value {
-    background-color: #88b2ff;
+    background-color: #0251a0;
+    color: #fff;
 }
 
